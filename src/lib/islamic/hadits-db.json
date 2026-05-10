@@ -1,0 +1,29 @@
+[
+  {
+    "id": "bukhari-muslim-sabr",
+    "source": "HR. Bukhari & Muslim",
+    "arabic": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ",
+    "text_id": "Sungguh menakjubkan perkara seorang mukmin. Semua urusannya adalah kebaikan baginya. Jika mendapat kesenangan ia bersyukur, dan itu kebaikan baginya. Jika ditimpa kesulitan ia bersabar, dan itu kebaikan baginya.",
+    "themes": ["kesedihan", "kecemasan", "syukur", "kesabaran"],
+    "tone": "uplifting",
+    "grading": "sahih"
+  },
+  {
+    "id": "tirmidhi-tawakkal",
+    "source": "HR. Tirmidzi",
+    "arabic": null,
+    "text_id": "Seandainya kalian bertawakkal kepada Allah dengan sebenar-benar tawakkal, niscaya Allah akan memberikan rezeki kepada kalian seperti Dia memberikan rezeki kepada burung yang pergi dalam keadaan lapar dan pulang dalam keadaan kenyang.",
+    "themes": ["pekerjaan", "kecemasan", "rezeki"],
+    "tone": "comforting",
+    "grading": "hasan sahih"
+  },
+  {
+    "id": "muslim-istighfar",
+    "source": "HR. Muslim",
+    "arabic": null,
+    "text_id": "Barangsiapa yang senantiasa beristighfar, maka Allah akan memberikan jalan keluar dari setiap kesedihannya, dan kelapangan dari setiap kesempitannya, dan memberikan rezeki kepadanya dari arah yang tidak disangka-sangka.",
+    "themes": ["dosa-taubat", "kesedihan", "kecemasan"],
+    "tone": "hopeful",
+    "grading": "sahih"
+  }
+]
