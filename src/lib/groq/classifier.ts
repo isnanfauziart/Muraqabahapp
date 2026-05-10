@@ -53,7 +53,7 @@ export function getRelevantIslamicReferences(themes: string[], needs_hadits: boo
     ? matchedAyat[Math.floor(Math.random() * matchedAyat.length)] 
     : ayatDb[Math.floor(Math.random() * ayatDb.length)];
 
-  const selectedHadits = matchedHadits.length > 0
+  const selectedHadits = (matchedHadits && matchedHadits.length > 0)
     ? matchedHadits[Math.floor(Math.random() * matchedHadits.length)]
     : null;
 
